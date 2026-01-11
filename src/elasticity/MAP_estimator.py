@@ -106,7 +106,7 @@ def MAPEstimator(u_x_ref : np.ndarray,
     grad_objective = lambda p: np.array([objective(p + e1 * h) - objective(p - e1 * h), objective(p + e2 * h) - objective(p - e2 * h)]) / (2.0 * h)
 
     # Run the Adam optimizer
-    lr = 3e-4
+    lr = 1e-2
     adam = GradientDescentOptimizer(lr=lr)
     #initial_guess = np.array([0.1, 0.5]) # (nu, log10_E)
     initial_guess = np.array([0.0, 1.0])

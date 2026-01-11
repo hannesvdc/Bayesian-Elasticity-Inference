@@ -4,7 +4,7 @@ from elasticity import MAPEstimator
 
 from plot_posterior import plotPosterior
 
-N_data_points = 10000
+N_data_points = 10
 data = np.load(f'../data/DIC_observations_N={N_data_points}.npz')
 observations = data["observations"]
 sensors = data["sensors"]

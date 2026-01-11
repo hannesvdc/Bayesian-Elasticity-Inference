@@ -20,7 +20,7 @@ def plotPosterior(N_data_points : int,
 
     # Make a grid of (nu, log10E) values
     n_grid_values = 101
-    nu_values = np.linspace(-0.2, 0.4, n_grid_values)
+    nu_values = np.linspace(-0.2, 0.499, n_grid_values)
     log10E_values = np.linspace(-1, 2, n_grid_values)
     grid_nu_values, grid_log10E_values = np.meshgrid(nu_values, log10E_values)
 
